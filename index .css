@@ -1,0 +1,308 @@
+:root {
+    --pink: #f14e95;
+    --bg: #080808;
+    --shadow: 0 2px 2px rgb(0 0 0 / 0.5);
+}
+
+
+body {
+    font-size: 1,2 rem;
+    font-family: 'work sans', sans-serif;
+    min-height: 4000px;
+}
+
+.hero::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url(img/cincin.jpg);
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    filter: blur(7.4px);
+}
+
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+}
+
+
+.hero h2, .hero h4, .hero p{
+    text-shadow: var(--shadow);
+}
+
+.hero h2, .hero h4 {
+    padding-top: 12rem;
+}
+
+.hero h1 {
+    font-family: 'sacramento';
+    font-size: 6rem;
+}   
+
+.hero h4 {
+    font-size: 1.6rem;
+}
+
+.hero p {
+    font-size: 1,4rem
+}
+
+.hero a {
+    color: var(--pink);
+    background-color: white;
+}
+
+.hero a:hover {
+    background-color: var(--pink);
+    color: white
+}
+
+.mynavbar .offcanvas {
+    height: 100vh;
+}
+
+.mynavbar {
+    background-color: rgba(255, 255, 255, 0.3) !important;
+    backdrop-filter: blur(4px);
+
+}
+
+.mynavbar .navbar-brand, .mynavbar .offcanvas-title{
+    font-family: 'sacramento', cursive;
+    font-size: 3.4rem;
+    font-weight: bold;
+}
+ 
+.mynavbar .nav-link {
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.home {
+ background-image: url(img/flora-pattern.png);
+ background-size: cover;
+ min-height: 100vh;
+ margin-top: -6rem;
+ padding-top: 15rem;
+ padding-bottom: 3rem;
+ 
+}
+
+.mynavbar .nav-link {
+   font-size: 1.7rem;
+   text-align: center;
+}
+
+.home h2 {
+    color: var(--pink);
+    font-size: 5rem;
+    font-family: 'sacramento';
+    font-weight: bold;
+}
+
+.home h3 {
+    color: #444;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.home p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.home .couple {
+    margin-top: 100px;
+}
+
+.home .couple h3 {
+    font-family: 'sacramento';
+    font-size: 2.4rem;
+    color: var(--pink);
+}
+.home .couple img {
+    width: 100%;
+
+}
+
+.home .hati {
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    display: flex;
+    border-radius: 50%;
+    box-shadow: 0 0 5px rgba( 0, 0, 0, 0.5);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%)translateY(190%);
+
+}
+
+.home .hati i {
+    margin: auto;
+    color: var(--pink);
+}
+
+.info {
+    background-color: var(--bg);
+    color: white;
+    padding-top: 10rem;
+    padding-bottom: 8rem;
+}
+.info h2 {
+    color: var(--pink);
+    font-family: 'sacramento';
+    font-size: 5rem;
+    font-weight: bold;
+}
+
+.info .alamat {
+    font-size: 1.1rem;
+}
+.info .description {
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.info .card{
+    background-color: rgba( 255, 255, 255, 0.2) !important;
+    color: white !important;
+    border: 1px solid #999;
+}
+
+.info .card-header {
+    border-bottom: 1px solid #999;
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+    
+}
+
+.info .card-body {
+    font-size: 1rem;
+}
+.info .card-footer {
+    border-top: 1px solid #999;
+    font-size: 0.9rem;
+    font-weight: 300
+
+}
+
+
+
+/* media querty */
+@media (max-width: 1200px) {
+    .home .hati {
+        transform: translateX(-50%)translateY(120%);
+    }
+}
+@media (max-width: 992px) {
+    html{
+        font-size: 75%;
+    }
+.home .hati {
+       display: none;
+    }
+
+}
+
+@media (max-width: 576px) {
+html{
+        font-size: 60%;
+    }
+}
+@media (max-width: 768px) {
+   html {
+        font-size: 65%;
+    }
+}
+    
+/* animasion */
+.set {
+  position: absolute;
+  width: 90%;
+  height: 90%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+.set div {
+  position: absolute;
+  display: block;
+}
+.set div:nth-child(1) {
+  left: 20%;
+  animation: animate 15s linear infinite;
+  animation-delay: -7s;
+}
+.set div:nth-child(2) {
+  left: 50%;
+  animation: animate 20s linear infinite;
+  animation-delay: -5s;
+}
+.set div:nth-child(3) {
+  left: 70%;
+  animation: animate 20s linear infinite;
+  animation-delay: 0s;
+}
+.set div:nth-child(4) {
+  left: 0%;
+  animation: animate 15s linear infinite;
+  animation-delay: -5s;
+}
+.set div:nth-child(5) {
+  left: 85%;
+  animation: animate 18s linear infinite;
+  animation-delay: -10s;
+}
+.set div:nth-child(6) {
+  left: 0%;
+  animation: animate 12s linear infinite;
+}
+.set div:nth-child(7) {
+  left: 15%;
+  animation: animate 14s linear infinite;
+}
+.set div:nth-child(8) {
+  left: 60%;
+  animation: animate 18s linear infinite;
+}
+@keyframes animate {
+  0% {
+    opacity: 0;
+    top: -10%;
+    transform: translateX(20px) rotate(0deg);
+  }
+  10% {
+    opacity: 1;
+  }
+  20% {
+    transform: translateX(-20px) rotate(45deg);
+  }
+  40% {
+    transform: translateX(-20px) rotate(90deg);
+  }
+  60% {
+    transform: translateX(20px) rotate(180deg);
+  }
+  80% {
+    transform: translateX(-20px) rotate(180deg);
+  }
+  100% {
+    top: 110%;
+    transform: translateX(-20px) rotate(225deg);
+  }
+}
+.set2 {
+  transform: scale(1) rotateY(180deg);
+  filter: blur(2px);
+}
+.set3 {
+  transform: scale(0.8) rotateX(180deg);
+  filter: blur(4px);
+}
